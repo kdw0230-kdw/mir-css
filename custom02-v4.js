@@ -1,5 +1,5 @@
 $(document).ready(function(){
-  if(!window.location.hostname.startsWith('kanu')){
+  if(!window.location.hostname.startsWith('mir')){
     document.documentElement.style.display='none';
     return;
   }
