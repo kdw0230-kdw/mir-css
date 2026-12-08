@@ -74,14 +74,18 @@ padding-left:20px;
     margin-top: 290px;
 }
 .main-date1 span{
-margin-left:20px;
-font-size:29px;
-color:#ffd700;
-word-break:keep-all;
-word-wrap:break-word;
-border-radius:15px;
-padding:10px 30px;
-font-family:"DNFForgedBlade";
+  font-size: 28px;
+  font-weight: 800;
+  color: #FFF1C2;
+  letter-spacing: -0.5px;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 1px 2px 2px #000000, 0 0 4px #000000, 0 0 8px #FF9900;
+  word-break:keep-all;
+  word-wrap:break-word;
+  border-radius:15px;
+  padding:10px 30px;
+  font-family:"DNFForgedBlade";
 }
 
 .section-promotion .section-promotion__list{
