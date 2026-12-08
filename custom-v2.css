@@ -43,7 +43,7 @@ text-shadow:0 0 20px rgba(102,37,.7),0 0 30px rgba(102,37,.7),0 0 40px rgba(102,
 
 @font-face {
     font-family: "HeirofLightBold";
-    src: url("https://cdn.jsdelivr.net/gh/kdw0230-kdw/lemon-css@main/HeirofLightBold.woff") format("woff");
+    src: url("https://cdn.jsdelivr.net/gh/kdw0230-kdw/mir-css@main/HeirofLightBold.woff") format("woff");
     font-weight: normal;
     font-style: normal;
 }
