@@ -1,5 +1,5 @@
 $(document).ready(function () {
-    const fleftDiv = document.querySelector('.lefts');
+    const fleftDiv = document.querySelector('.fleft');
         if (fleftDiv) {
             if (!fleftDiv.innerHTML.includes('GK Entertainment')) {
                 const pElement = document.createElement('p');
