@@ -15,6 +15,7 @@ $(document).ready(function(){
     }
   }
   var vdsBack=document.getElementById('vdsBack');
+      console.log("1111");
     if(vdsBack){
       console.log("1234");
       vdsBack.src='https://cdn.jsdelivr.net/gh/kdw0230-kdw/mir-css@main/mir_main_bg.mp4';
